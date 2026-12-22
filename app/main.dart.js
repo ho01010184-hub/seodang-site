@@ -243019,7 +243019,7 @@ s.f=this.b===!0
 s.Q=null},
 $S:0}
 A.aX4.prototype={
-k(a){var s,r,q,p=this,o=null,n=p.c,m=n==="max"?"\ud504\ub85c \uc804\ubd80 + AI \ud559\ubd80\ubaa8 \uc9c8\ubb38 \ub2f5\ubcc0 \xb7 \ud68c\uc6d0\xb7\uc154\ud2c0 \uc81c\ud55c \uc5c6\uc74c":"\ud68c\uc6d0 400\uba85\xb7\uc154\ud2c0 3\ub300 \xb7 AI \uacf5\uc9c0\xb7\ub2f5\uc7a5\xb7\uc218\uc5c5 \ub178\ud2b8 \xb7 \ubc18\ubcc4\xb7\uac15\uc0ac\ubcc4 \ud1b5\uacc4",l=A.G(14),k=p.w,j=k?B.u.bR(0.04):B.ax,i=p.f,h=i?17:18,g=k?B.J:B.u,f=A.G(14)
+k(a){var s,r,q,p=this,o=null,n=p.c,m=n==="max"?"\ud504\ub85c \uc804\ubd80 \xb7 \ud68c\uc6d0\xb7\uc154\ud2c0 \uc81c\ud55c \uc5c6\uc74c":"\ud68c\uc6d0 400\uba85\xb7\uc154\ud2c0 3\ub300 \xb7 \ubc18\ubcc4\xb7\uac15\uc0ac\ubcc4 \ud1b5\uacc4",l=A.G(14),k=p.w,j=k?B.u.bR(0.04):B.ax,i=p.f,h=i?17:18,g=k?B.J:B.u,f=A.G(14)
 if(i)s=k?B.t:B.q
 else s=k?B.B:B.M
 s=A.b6(s,B.w,i?2:1)
