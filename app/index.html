@@ -43,6 +43,22 @@
   -->
   <!-- 아이폰 HEIC 사진 → JPEG (브라우저는 HEIC 를 못 읽는다). lib/core/heic_convert_web.dart 가 부른다. -->
   <script src="https://cdn.jsdelivr.net/npm/heic2any@0.0.4/dist/heic2any.min.js" defer></script>
-  <script src="flutter_bootstrap.js?v=20261217122827" async></script>
+  <!-- 복사할 때 줄바꿈 방지 문자(U+2060, keepWords 가 넣는다)를 뺀다 — 웹은 브라우저가 직접 복사해서 앱 쪽 복사 동작을 거치지 않는다 -->
+  <script>
+    document.addEventListener('copy', function (e) {
+      var el = document.activeElement;
+      while (el && el.shadowRoot && el.shadowRoot.activeElement) el = el.shadowRoot.activeElement;
+      var t = '';
+      if (el && typeof el.value === 'string' && el.selectionStart != null) {
+        t = el.value.substring(el.selectionStart, el.selectionEnd);
+      } else {
+        t = String(window.getSelection() || '');
+      }
+      if (t.indexOf('\u2060') < 0 || !e.clipboardData) return;
+      e.clipboardData.setData('text/plain', t.replace(/\u2060/g, ''));
+      e.preventDefault();
+    }, true);
+  </script>
+  <script src="flutter_bootstrap.js?v=20261222122825" async></script>
 </body>
 </html>
